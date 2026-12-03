@@ -1,0 +1,6 @@
+{
+  "name": "DriveWay Rentals Learning Companion",
+  "description": "Complete Java project learning platform, source code explorer, architecture guide, and viva preparation companion for DriveWay Rentals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
